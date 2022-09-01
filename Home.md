@@ -8,4 +8,4 @@ We will try to let it know in the wiki.
 > you'll end up in the Backrooms
 
 Here are the documented functionalities :
-* Portal to Level 0
+* [Portals](../Portals)
