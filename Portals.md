@@ -12,7 +12,6 @@ The portal to level 0 is really simple, but quite expensive in a way.
 3. That's it!
 
 # Level 1
-**This feature isn't released yet.**
 
 This Level 1 portal is very simple.
 1. Get Gray Concrete
