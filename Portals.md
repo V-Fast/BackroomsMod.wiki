@@ -15,6 +15,6 @@ The portal to level 0 is really simple, but quite expensive in a way.
 **This feature isn't released yet.**
 
 This Level 1 portal is very simple.
-1. Get Concrete and Gravel and put them both on a crafting grid to get **Stained Concrete**
-2. Once you have minimum 10 Stained Concrete, you can do the portal
+1. Get Gray Concrete
+2. Do a nether portal using the Gray Concrete
 3. Right click with a **Wrench** to open the portal.
