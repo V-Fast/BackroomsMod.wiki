@@ -9,3 +9,4 @@ We will try to let it know in the wiki.
 
 Here are the documented functionalities :
 * [Portals](./Portals)
+* The [Radio Block](./Radio)
