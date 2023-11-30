@@ -1,3 +1,3 @@
 # Welcome to The Backrooms Mod wiki!
 
-**WARNING: THIS WIKI IS NOW OUTDATED, USE [NEW WIKI](https://lumaa.gitbook.io/backrooms)**
+For versions <= 0.1.5, use the [old wiki](https://lumaa.gitbook.io/backrooms)
