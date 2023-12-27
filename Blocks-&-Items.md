@@ -49,7 +49,21 @@ Marks a far, *far*, **far away** exit. Found in Level Run.
 Plays tapes, how nice.
 
 ### Radio
-Uhh...
+See the [Radio](https://github.com/V-Fast/BackroomsMod/wiki/Radio#usage) page.
 
 # Items
 
+### Silken Book
+A book. *Nothing more*.
+
+### (Cooked) Almond Water
+Recovers Sanity, just remember to cook it.
+
+### Tapes
+~~Creepy~~ **VERY NICE** music.
+
+### Camera
+Records things. (not actually (yet), just decorative)
+
+### Energy Bar
+Gives you **SPEEEEEEEEEEED BABY**.
